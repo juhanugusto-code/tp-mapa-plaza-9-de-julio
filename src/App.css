@@ -1,0 +1,89 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 860px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.header {
+  width: 100%;
+  padding: 2rem 1.5rem 1.25rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #1d4ed8;
+  background-color: #dbeafe;
+  border-radius: 9999px;
+}
+
+.header h1 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.35rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.map-wrapper {
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  max-width: 780px;
+  height: 440px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px -8px rgba(15, 23, 42, 0.2);
+}
+
+.footer {
+  width: 100%;
+  padding: 1rem 1.5rem 1.5rem;
+  font-size: 0.875rem;
+  color: #64748b;
+  border-top: 1px solid #f1f5f9;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 1.5rem 1rem 1rem;
+  }
+
+  .map-wrapper {
+    padding: 1rem;
+  }
+
+  .map-wrapper iframe {
+    height: 340px;
+  }
+}
